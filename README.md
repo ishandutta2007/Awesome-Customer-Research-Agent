@@ -68,6 +68,7 @@ This repository tracks notable **SaaS platforms** and **open-source projects** b
 | **[Discuss.io](https://www.discuss.io/)** | Enterprise video research platform with strong AI analysis and global participant recruitment. | **Free Consultation**. Quote-based pricing for AI & Human-led research. | **$18M Valuation** (Pre-merger) / $7.7M Funding |
 | **[Aurelius](https://www.aureliuslab.com/)** | Powerful research repository and insights platform for synthesis and reporting. | **30-Day Free Trial** (Full access). Monthly/Annual subscriptions. | Bootstrapped / Accelerator-backed (<$2M Est. Valuation) |
 | **[User Intuition](https://userintuition.com/)** | AI-moderated research using a "pay-per-quality-interview" model with pattern detection. | **Starter**: $0/mo ($25/voice interview). **3 Free Interviews** trial. | Bootstrapped / Pre-seed (<$1M Est. Valuation) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | Freemium | - |
 
 
 ### 🛠️ Advanced & Specialized Platforms
